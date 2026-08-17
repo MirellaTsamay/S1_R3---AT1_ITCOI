@@ -1,6 +1,6 @@
-# ❓ Perguntas do Quiz - Protocolo MQTT
+# Perguntas do Quiz - Protocolo MQTT
 
-Documento com as questões desenvolvidas para a gamificação na plataforma Wayground.
+Documento com as questões desenvolvidas pro quiz
 
 ---
 
